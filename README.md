@@ -1,5 +1,7 @@
 # C2Switcher (Windows Edition)
 
+![C2Switcher for Windows: manage multiple Claude Code accounts from the system tray, with usage tracking and load balancing](docs/media/cover.png)
+
 > Manage multiple Claude Code accounts with usage tracking, load balancing, and a system tray app
 
 **This project is derived from [can1357/c2switcher](https://github.com/can1357/c2switcher)**, the original multi-account Claude Code manager created by [@can1357](https://github.com/can1357). The core concept, load-balancing algorithm, and CLI design all originate there. All credit for the original idea and implementation belongs to them.
